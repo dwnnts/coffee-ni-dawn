@@ -1,1 +1,1 @@
-# Cinnamon Dolce Syrup
+# Cinnamon Syrup

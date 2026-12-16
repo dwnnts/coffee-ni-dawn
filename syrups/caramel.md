@@ -1,1 +1,1 @@
-# Cinnamon Syrup
+# Caramel Syrup

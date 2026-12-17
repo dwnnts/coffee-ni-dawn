@@ -9,4 +9,10 @@
 -1 cup whole milk
 -whipped cream
 
+## HOW TO MAKE WHITE CHOCOLATE MOCHA
+
+###STEP 1 
+
+- HEAT UP WHITE CHOCOLATE CHIPS ON LOW HEAT UNTIL SOFTENED.
+
 
